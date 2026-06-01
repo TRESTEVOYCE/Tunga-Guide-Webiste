@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Tunga Guide</title>
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="logo">
+            <img src="Sources/images/tunga_logo.png" alt="Tunga Guide Logo">
+            <h1>Tunga Guide</h1>
+        </div>
+        
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#history">History</a>
+            <a href="#about">About</a>
+            <a href="#mayor">Current Mayor</a>
+            <a href="#tour">Take a Tour</a>
+        </div>
+        
+        <button class="menu-toggle" aria-label="Toggle navigation" onclick="document.getElementById('sidebar').classList.toggle('active')">
+            ☰
+        </button>
+    </nav>
+    
+    <aside class="sidebar" id="sidebar">
+        <button class="close-btn" onclick="document.getElementById('sidebar').classList.remove('active')">&times;</button>
+        <div class="logo">
+            <img src="Sources/images/tunga-logo.png" alt="Tunga Spots Logo">
+            <h1>Tunga Spots</h1>
+        </div>
+        <div class="nav-links">
+            <ul>
+                <li><a href="#home" onclick="document.getElementById('sidebar').classList.remove('active')">Home</a></li>
+                <li><a href="#history" onclick="document.getElementById('sidebar').classList.remove('active')">History</a></li>
+                <li><a href="#about" onclick="document.getElementById('sidebar').classList.remove('active')">About</a></li>
+                <li><a href="#mayor" onclick="document.getElementById('sidebar').classList.remove('active')">Current Mayor</a></li> 
+                <li><a href="#tour" onclick="document.getElementById('sidebar').classList.remove('active')">Take a Tour</a></li>
+            </ul>
+        </div>
+    </aside>
+
+    <main class="content" id="content">
+
+        <section id="home" class="hero-section">
+            <h2>Welcome to Tunga Leyte</h2>
+            <p>Discover the hidden gems of Tunga Spots, a place where history and culture come alive.</p>
+            <a href="#about" class="btn">Learn More</a>
+        </section>
+
+        <section id="history" class="history-section">
+            <h2>History of Tunga</h2>
+            <div class="history-information">
+                <p>
+                    The municipality of Tunga existed as early as 1860 as a barrio of Barugo. At that time only about fifty families were residing there, most of them coming from the different towns of Barugo, Carigara and Jaro. There are different versions that have been told as to why the place was called Tunga. Due to their stronger credibility, only two of these legends have been selected as the possible ones. One states that according to our forefathers, before Tunga became a barrio, people from Ormoc, Carigara, Barugo, Jaro and Tacloban engaged in trade with each other and they had to stop by or pass this place. Some of them even made it their contact point for conducting their business. Through their exchange of ideas and conversations, they concluded that this place was halfway between Ormoc and Tacloban or Carigara and Jaro. Since it had no name at the time, people started calling it Tunga, the dialect for half. When it became a barrio, the residents, due to their familiarity with the name christened the place Tunga.
+                </p>
+                <p>
+                    The other version states that Tunga acquired its name when at the time it was organized into a barrio, there was a river cutting the place in half.
+                </p>
+                <p>
+                    Tunga had only a Teniente del Barrio as its local official when it was organized into a barrio. The first Teniente del Barrio was Magno Arguilles and the last was Paulo Cotoner. It had no school and the chapel, which used to stand on the present school grounds, was rarely visited by a priest. In order to have formal education and to fulfill their religious duties, the people had to travel fifteen kilometers to Barugo, their mother municipality. By 1908, the first formal education (first grade only) was introduced. That same year, the chapel was transferred to the present market site and so Sunday mass was always held. By the year 1909, a permanent school building was constructed and second grade was added, saving the young children from the arduous task of going to and from Barugo to attend classes there. Finally in 1936, a complete elementary education was established.
+                </p>
+                <p>
+                    During this year, Tunga was considered the biggest and most progressive of all barrios of Barugo in terms of population, area, income and revenue derived from taxes of merchants, traders and businesses. The municipality of Barugo, realizing the potential of the barrio constructed a public market in the area.
+                </p>
+                <p>
+                    With the population, complete elementary school facilities, market and adequate revenue derived from taxation, Tunga could have passed as an independent municipality.
+                </p>
+                <p>
+                    In 1941, World War II came. Progress and development in Tunga came to a standstill. When the Japanese forces occupied the barrio, most of its residents fled into the woods, leaving Tunga almost deserted. Elementary education was stopped and although the Japanese forces were at a minimum, emotional and physical damages to the barrio people were evident.
+                </p>
+                <p>
+                    When the nation was liberated in 1944, Tunga, once a progressive and populous barrio was reduced to an underdeveloped one. However, the people who fled during the war started coming back to rehabilitate the place. With strong determination, the barrio grew into a prosperous one in just a few years. By 1946, only two years after the liberation, secondary education (first and second year) was established. Aside form having a complete elementary education, the distinction of being the only barrio in this part of Leyte with secondary education attracted more people to set up their residence in Tunga thus increasing the population. In the later part of 1948, the local intellectuals headed by Domingo A. Ponferrada, then a high school principal, began considering Tunga as an independent municipality for some reasons. The first consideration was due to its area, population, per capita income, revenues, business and educational facilities. Secondly, since Tunga was still under the jurisdiction of its mother municipality, Barugo, which was 15 kilometers away, all transactions with the government had to be made there, and this proved a continual burden for the people of Tunga. The mere getting of a residence certificate had to be done there as well as the blessing and burial of the dead. It was difficult for them to walk 15 kilometers to the cemetery which was found in Barugo. These reasons proved justifiable so in early 1949, they began gathering the necessary data and endorsed them to Congressman Atilano Cinco who was then the representative of Leyte, second district. In February 1949, Congressman Cinco presented a bill to Congress calling for the creation of Tunga as an independent municipality. By April of the same year, the bill was unanimously approved both in the lower house and the Senate and was submitted to then President Quirino for approval. However, for political reasons, the bill was vetoed by the President in May of that year.
+                </p>
+                <p>
+                    Undaunted by their failure, the same people who worked for the creation of Tunga into a municipality searched for another way by which it could become one and by September they decided that the only means was through an Executive Order. They accomplished all necessary and pertinent papers and submitted them to the President through the Secretary of the Interior. Their efforts finally paid off, for on September 24, 1949, Executive Order No. 266, creating the barrio of Tunga into an independent municipality was signed by President Elpidio Quirino. On November 15, 1949, the municipality of Tunga was formally inaugurated and the following first appointed town officials took their oath:
+                </p>
+                <p>
+                    Domingo Ponferrada - Municipal Mayor<br>
+                    Norberto Quintana - Municipal Vice-Mayor<br>
+                    Pastor Alcober - Councilor<br>
+                    Protacio Cubilla - Councilor<br>
+                    Honorio Aborca - Councilor<br>
+                    Maximo Cabunas - Councilor
+                </p>
+                <p>
+                    When Tunga was created an independent municipality, its total land area was 38.20 square kilometers including the sitios of Banawang, Balire and Astorga (formerly Upat). The town had its own elementary school building, public market and chapel. High school facilities were privately owned. The population was over five thousand and the revenue was sufficient to maintain an independent municipality.
+                </p>
+                <p>
+                    An election was held in 1951 and Domingo Ponferrada was elected for the second term. He was succeeded by the following with their respective terms of office:
+                </p>
+                <p>
+                    1956-1959 : Vicente Catenza, Sr.<br>
+                    1960-1963 : Primo E. Obsequio, Sr.<br>
+                    1964-1967 : Flor M. Uribe<br>
+                    1968-1970 : Eufracio B. Cosio<br>
+                    1971- : Simeon A. Ongbit, Sr.
+                </p>
+                <p>
+                    Today, the municipality of Tunga has eight barangays, a population of over nine thousand, complete elementary and high school facilities, cemented roads, a good government and better maintenance of peace and order.
+                </p>
+                <div class="source-wrapper">
+                    <a href="https://www.mission.net/philippines/tacloban/page?lang=eng&pg_id=1761" class="btn btn-secondary" target="_blank">View Source</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="about-content">
+                <h2>About Tunga Spots</h2>
+                <p>
+                    Tunga is a landlocked municipality in the coastal province of Leyte.
+                </p>
+                <p>
+                    The municipality has a land area of 7.70 square kilometers or 2.97 square miles which constitutes 0.12% of Leyte's total area. Its population as determined by the 2020 Census was 7,656. This represented 0.43% of the total population of Leyte province, or 0.17% of the overall population of the Eastern Visayas region. Based on these figures, the population density is computed at 994 inhabitants per square kilometer or 2,578 inhabitants per square mile.
+                </p>
+                <div class="source-wrapper">
+                    <a href="https://www.philatlas.com/visayas/r08/leyte/tunga.html" class="btn btn-secondary" target="_blank">View PhilAtlas Source</a>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31295.63229871146!2d124.7335133379659!3d11.248174548680196!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3307f59fcb0f0275%3A0x6b44766bb073bb85!2sTunga%2C%20Leyte!5e0!3m2!1sen!2sph!4v1710000000000!5m2!1sen!2sph" 
+                    width="100%" 
+                    height="300" 
+                    style="border:0; border-radius: 12px;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </section>
+
+        <!-- New Elegantly Styled Mayor Section -->
+        <section id="mayor" class="municipality-mayors">
+            <h2>Current Leadership</h2>
+            <div class="mayors-container">
+                <div class="mayor-card">
+                    <!--
+                    <div class="mayor-img-wrapper">
+                        <img src="Sources/images/mayor1.jpg" alt="Mayor Reinbert C. Costelo">
+                    </div> -->
+
+                    <div class="mayor-meta">
+                        <h3>Reinbert C. Costelo</h3>
+                        <span class="term-badge">2022 - Present</span>
+                    </div>
+                </div>
+                <div class="mayor-informations">
+                    <p class="lead-text">
+                        Serving as the Municipal Mayor since 2022, Reinbert C. Costelo drives development initiatives aimed at transforming Tunga into an active hub of history, sustainability, and community prosperity.
+                    </p>
+                    <p>
+                        Through proactive administration, his platform emphasizes improving local infrastructure, expanding access to grassroots education, and safeguarding the unique socio-cultural heritage that anchors the municipality.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tour" class="tour-section">
+            <div class="tour-content">
+                <h2>Take a Tour</h2>
+                <p>
+                    Explore the beauty of Tunga Spots through our virtual tour. Experience the rich culture, stunning landscapes, and vibrant community that make Tunga a unique destination. Click the button below to start your journey!
+                </p>
+            </div>
+
+            <div class="tour-gallery-mosaic">
+
+                <figure class="gallery-item item-wide">
+                    <div class="gallery-img-container">
+                        <img src="Sources/images/tunga_river-KARKAR.jpg" alt="Tunga River">
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="spot-tag">Nature</span>
+                        <figcaption class="spot-title">Tunga River (Karkar)</figcaption>
+                    </div>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <div class="gallery-img-container">
+                        <img src="Sources/images/lemon-grass-resort.jpg" alt="Lemon Grass Resort">
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="spot-tag">Resort</span>
+                        <figcaption class="spot-title">Lemon Grass Resort</figcaption>
+                    </div>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <div class="gallery-img-container">
+                        <img src="Sources/images/aurora's-garden.jpg" alt="Aurora's Garden">
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="spot-tag">Leisure</span>
+                        <figcaption class="spot-title">Aurora's Garden</figcaption>
+                    </div>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <div class="gallery-img-container">
+                        <img src="Sources/images/river.jpg" alt="Tunga River View">
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="spot-tag">Nature</span>
+                        <figcaption class="spot-title">Tunga River View</figcaption>
+                    </div>
+                </figure>
+
+
+                <figure class="gallery-item item-tall">
+                    <div class="gallery-img-container">
+                        <img src="Sources/images/tunga-church.jpg" alt="Tunga Church Exterior">
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="spot-tag">Heritage</span>
+                        <figcaption class="spot-title">Tunga Church Exterior</figcaption>
+                    </div>
+                </figure>
+
+
+                <figure class="gallery-item">
+                    <div class="gallery-img-container">
+                        <img src="Sources/images/tunga-church-inside.jpg" alt="Tunga Church Interior">
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="spot-tag">Heritage</span>
+                        <figcaption class="spot-title">Tunga Church Interior</figcaption>
+                    </div>
+                </figure>
+
+            </div>
+        </section>
+        
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+
+            <div class="footer-info">
+                <h3>About Tunga Guide</h3>
+                <p>
+                    A personal project aiming to provide comprehensive information about the municipality of Tunga and promote its unique tourist attractions.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Explore</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#history">History</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#mayor">Leadership</a></li>
+                    <li><a href="#tour">Virtual Tour</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Bottom Copyright Bar -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 Tunga Guide. Is a personal project to aiming to provide comprehensive information about the municipality of tunga and promote its tourist attractions.</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>
+
+
+
